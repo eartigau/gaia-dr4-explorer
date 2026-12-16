@@ -1,0 +1,27 @@
+/* The Gaia DR4 explorer (explorer.js): what the website adds to the window's
+   page, and what it hides (what only the window's machine can do). */
+body.explorer #prerelease,
+body.explorer .tab[data-view="params"],
+body.explorer #pdfs,
+body.explorer #lim_pdf,
+body.explorer #rv_lim_pdf,
+body.explorer #rv_path,
+body.explorer #sp_card,
+body.explorer #rf_simbad { display: none !important; }
+
+.xp-box { display: inline-flex; align-items: center; gap: 4px; margin-left: 6px; }
+.xp-box .home-link { font: inherit; font-size: 11px; cursor: pointer; }
+.xp-box .pill { font-size: 10px; }
+
+.xp-gate { z-index: 50; }
+.xp-gate-box { width: min(420px, 92vw); height: auto; display: block; padding: 10px 12px; }
+.xp-gate-box h3 { margin: 0 0 4px; font-size: 14px; }
+.xp-gate-box .row { display: flex; gap: 5px; margin-top: 6px; }
+.xp-gate-box input { flex: 1; font-size: 12px; }
+.xp-gate-box .warn { color: #ffab4a; min-height: 14px; margin: 4px 0 0; }
+
+.xp-help { width: min(680px, 94vw); height: auto; max-height: 90vh; overflow: auto; display: block; padding: 8px 12px;
+  font-size: 12px; line-height: 1.4; }
+.xp-help p, .xp-help ol { margin: 4px 0; }
+.xp-help ol { padding-left: 18px; }
+.xp-help .mono { font-family: "IBM Plex Mono", monospace; font-size: 11px; }
